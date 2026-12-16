@@ -1,6 +1,6 @@
-# ACM-W DSA Learning Programme — Month 1: Foundations
+# ACM-W DSA Learning Programme Month 1: Foundations
 
-Welcome! This repository contains the learning path, resources, practice tasks and submission guidance for Month 1 of the ACM-W DSA programme.
+This repository contains the learning path, resources, practice tasks and submission guidance for Month 1 of the ACM-W DSA programe.
 
 ## Month 1 roadmap
 
@@ -17,13 +17,13 @@ Welcome! This repository contains the learning path, resources, practice tasks a
 2. Read its README and learning resources.
 3. Attempt the practice problems before viewing hints or solutions.
 4. Keep your code in your own solution repository or local folder.
-5. Submit weekly progress using the Google Form shared by organisers.
-6. Ask questions in your peer group or the club's designated discussion channel.
+5. Submit weekly progress using the Google Form shared later.
+6. Ask questions in your peer group and dont hesitate to ask even the smallest of questions.
 
 ## Suggested weekly routine
 
 - Session 1: concept introduction, examples and guided practice.
-- Between sessions: complete beginner-friendly problems.
+- Between sessions complete beginner-friendly problems
 - Session 2: problem-solving walkthrough, challenge and doubt-clearing.
 - End of week: submit the progress check-in.
 
