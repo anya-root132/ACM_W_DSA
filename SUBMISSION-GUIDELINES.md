@@ -65,14 +65,14 @@ At the end of each week:
 3. Complete the ACM-W weekly Google Form.
 4. Paste your fork URL and list the problems attempted and solved.
 
-A GitHub link alone does not count as the weekly check-in. The form is how organisers record participation consistently.
+A GitHub link alone does not count as the weekly check-in. The form is how we record participation consistently.
 
 ## 6. How progress is reviewed
 
 - Peer coordinators check whether group members submitted the form and whether the linked repository is accessible.
-- Organisers may spot-check a small sample of solutions for correctness and explanation.
-- You are not expected to solve every stretch problem. Focus on understanding and consistent progress.
-- If you are stuck, mention the problem and what you tried in the form so the team can identify topics for a doubt-clearing session.
+- i will spot-check a small sample of solutions for correctness and explanation.
+- You are not expected to solve every stretch problem. Solve the ones u find interesting. Focus on understanding and consistent progress.
+- If you are stuck mention the problem and what you tried in the form so the team can identify topics for a doubt clearing sessions which i plan to conduct every other week.
 
 ## 7. Weekly reflection
 
